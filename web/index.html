@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="REAL-Colon mini: A controlled benchmark for polyp-presence classification.">
+    <meta name="author" content="Mehmet Aytuğ Yürük, Abbas Memiş">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://mehmetaytugyuruk.github.io/real-colon-mini/">
+    <meta name="theme-color" content="#ffffff">
+    <title>REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification</title>
+
+    <meta property="og:title" content="REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification">
+    <meta property="og:description" content="REAL-Colon mini: A controlled benchmark for polyp-presence classification.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://mehmetaytugyuruk.github.io/real-colon-mini/">
+    <meta property="og:image" content="https://mehmetaytugyuruk.github.io/real-colon-mini/assets/images/og-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Mehmet Aytuğ Yürük">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification">
+    <meta name="twitter:description" content="REAL-Colon mini: A controlled benchmark for polyp-presence classification.">
+    <meta name="twitter:image" content="https://mehmetaytugyuruk.github.io/real-colon-mini/assets/images/og-preview.jpg">
+    <meta name="twitter:image:alt" content="REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@600;700&amp;family=Noto+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css?v=20261225-contrast-1">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "REAL-Colon mini: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification",
+      "description": "REAL-Colon mini: A controlled benchmark for polyp-presence classification.",
+      "author": [
+        { "@type": "Person", "@id": "https://mehmetaytugyuruk.github.io/#person", "name": "Mehmet Aytuğ Yürük", "url": "https://mehmetaytugyuruk.github.io/" },
+        { "@type": "Person", "name": "Abbas Memiş" }
+      ],
+      "creativeWorkStatus": "Under Review",
+      "url": "https://mehmetaytugyuruk.github.io/real-colon-mini/",
+      "image": "https://mehmetaytugyuruk.github.io/real-colon-mini/assets/images/og-preview.jpg",
+      "hasPart": [
+        { "@type": "SoftwareSourceCode", "name": "Source code", "url": "https://github.com/mehmetaytugyuruk/real-colon-mini" }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+<main id="main-content">
+  <header class="publication-header container">
+    <h1><span class="submission-note">(Submitted to ISBI 2027)</span><span class="project-name">REAL-Colon mini</span>: A Controlled Benchmark for Assessing Video-Level Data Leakage and Cross-Cohort Generalization in Polyp-Presence Classification</h1>
+
+    <div class="publication-authors">
+      <span class="author"><a href="https://mehmetaytugyuruk.github.io/">Mehmet Aytuğ Yürük</a><sup>1</sup></span>,
+      <span class="author">Abbas Memiş<sup>2</sup></span>
+    </div>
+    <div class="publication-affiliations">
+      <span><sup>1</sup>Department of Artificial Intelligence and Data Engineering, İstanbul University, İstanbul, Türkiye</span>
+      <span><sup>2</sup>Department of Computer Engineering, İstanbul University, İstanbul, Türkiye</span>
+    </div>
+
+    <nav class="publication-links" aria-label="Project resources">
+      <a class="resource-link" href="https://github.com/mehmetaytugyuruk/real-colon-mini" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.69 2.5 3.26 1.13.1-.72.39-1.21.71-1.49-2.49-.28-5.1-1.25-5.1-5.54 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.07-1.15 3.07-1.15.62 1.53.23 2.67.12 2.95.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.26-5.12 5.54.4.35.76 1.03.76 2.08v2.88c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        <span>Code</span>
+      </a>
+      <button class="resource-link" type="button" disabled title="Paper link will be added">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4v12A1.5 1.5 0 0 1 16.5 21h-9A1.5 1.5 0 0 1 6 19.5v-14A2 2 0 0 1 7 3.5Z"/><path d="M14 3.5v4h4M8.5 12h7M8.5 16h7"/></svg>
+        <span>Paper</span>
+      </button>
+      <a class="resource-link" href="https://huggingface.co/datasets/mehmetaytugyuruk/real-colon-mini" target="_blank" rel="noopener noreferrer"><span class="huggingface-icon" aria-hidden="true">🤗</span><span>Dataset</span></a>
+    </nav>
+  </header>
+
+  <section class="section shaded" id="abstract" aria-labelledby="abstract-title">
+    <div class="container container-narrow">
+      <h2 id="abstract-title">Abstract</h2>
+      <p class="abstract-text">In medical image analysis, domain shift and data leakage are among the key and prominent challenges that can affect the reliability of reported model performance. In this paper, we present <strong><em>REAL-Colon mini</em></strong>, a controlled benchmark for frame-level polyp-presence classification derived from the publicly available REAL-Colon dataset, with 132,365 images selected from 60 colonoscopy videos across four acquisition cohorts. For each cohort, we define three distinct training cases (Case A, Case B, and Case C) to examine the effects of domain shift and data leakage. These cases share a training core and are matched in image count, video count, and class balance, while the evaluation set remains fixed. In Case A, different frames from the evaluation videos were selected as training images to examine the effect of data leakage. In Case B, the training and evaluation sets contain images from different patients with no overlap. In Case C, to examine the effect of domain shift, test images from each target cohort were evaluated using models trained only on images from the other cohorts. We also report ResNet-18 baseline results on <em>REAL-Colon mini</em>. Case A achieved higher AP than Case B in all cohorts (<strong>mean AP: 0.866 vs. 0.565</strong>), while B-C differences were smaller and varied by cohort. Overall, <em>REAL-Colon mini</em> provides a reusable benchmark with predefined splits; the dataset and source code will be publicly available at <a href="https://mehmetaytugyuruk.github.io/real-colon-mini/">https://mehmetaytugyuruk.github.io/real-colon-mini/</a>.</p>
+    </div>
+  </section>
+
+</main>
+  </body>
+</html>
